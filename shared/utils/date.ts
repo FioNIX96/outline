@@ -31,7 +31,7 @@ import {
   sv,
   tr,
   vi,
-  ru
+  ru,
   uk,
   zhCN,
   zhTW,
