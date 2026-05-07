@@ -31,6 +31,7 @@ import {
   sv,
   tr,
   vi,
+  ru
   uk,
   zhCN,
   zhTW,
@@ -278,6 +279,7 @@ const locales = {
   pl_PL: pl,
   sv_SE: sv,
   tr_TR: tr,
+  ru_RU: ru,
   uk_UA: uk,
   vi_VN: vi,
   zh_CN: zhCN,

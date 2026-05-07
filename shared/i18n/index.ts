@@ -93,6 +93,10 @@ export const languageOptions: LanguageOption[] = [
     value: "tr_TR",
   },
   {
+    label: "Русский",
+    value: "ru_RU",
+  },
+  {
     label: "Українська (Ukrainian)",
     value: "uk_UA",
   },
